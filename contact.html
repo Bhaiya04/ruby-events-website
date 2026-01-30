@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Ruby Events Catering & Event Hire</title>
+    <meta name="description" content="Contact Ruby Events for luxury catering and event hire services. Get a quote for your wedding, corporate function, or private event.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/luxury-catering.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo-container">
+                    <img src="C:\Users\rahul\Desktop\Rahul Files\Ruby website ting\img\Ruby_Logo.png" alt="Ruby Events Logo" class="logo-img">
+                    <div class="logo-text">Ruby Events</div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="height: 60vh; min-height: 400px;">
+        <div class="hero-content">
+            <h1>Let's Create Your Perfect Event</h1>
+            <p class="hero-subtitle">Get in touch to discuss your catering and event hire needs</p>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear about your upcoming event and how we can help make it extraordinary</p>
+            </div>
+            
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="fade-in">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="eventDate" class="form-label">Event Date</label>
+                            <input type="date" id="eventDate" name="eventDate" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Tell us about your event *</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Please describe your event, preferred services, guest count, venue, and any specific requirements..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info fade-in">
+                    <h3 style="margin-bottom: 2rem;">Get in Touch</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span>📧</span>
+                        </div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>ruby@downlikeaclown.com</p>
+                            <p style="font-size: 0.9rem; color: var(--charcoal-grey);">We typically respond within 24 hours</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span>📞</span>
+                        </div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+27 69 420 6769</p>
+                            <p style="font-size: 0.9rem; color: var(--charcoal-grey);">Monday - Friday: 9AM - 6PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span>📍</span>
+                        </div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>Ruby Events Headquarters<br>
+                            227 Bundus</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span>⏰</span>
+                        </div>
+                        <div>
+                            <h4>Response Time</h4>
+                            <p>We aim to respond to all inquiries within 24 hours. For urgent requests, please call us directly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" style="background: var(--light-grey);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Find Us</h2>
+                <p>Visit our showroom to explore our collection in person</p>
+            </div>
+            <div style="background: var(--medium-grey); border-radius: 12px; height: 400px; display: flex; align-items: center; justify-content: center; color: var(--charcoal-grey);">
+                <div class="text-center">
+                    <h3>Google Map Embed</h3>
+                    <p>Interactive map showing our location</p>
+                    <p style="font-size: 0.9rem; margin-top: 1rem;">[Google Maps embed would go here]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions about our services</p>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="margin-bottom: 2rem;">
+                    <h3 style="color: var(--gold-accent); margin-bottom: 1rem;">How far in advance should I book?</h3>
+                    <p>We recommend booking as early as possible, especially for peak wedding season and holiday periods. Ideally, 3-6 months in advance for larger events, but we can often accommodate shorter notice depending on availability.</p>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <h3 style="color: var(--gold-accent); margin-bottom: 1rem;">Do you offer delivery and setup?</h3>
+                    <p>Yes, we provide full delivery, setup, and collection services throughout the region. Our professional team ensures everything is perfectly arranged for your event.</p>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <h3 style="color: var(--gold-accent); margin-bottom: 1rem;">Can I customize my package?</h3>
+                    <p>Absolutely! We work with you to create a customized package that meets your specific needs and budget. Mix and match from our full range of services to create your perfect event setup.</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--gold-accent); margin-bottom: 1rem;">What areas do you serve?</h3>
+                    <p>We primarily serve the local region from our base at 227 Bundus, but we can accommodate events further afield. Please contact us to discuss your location and requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section" style="background: var(--light-grey);">
+        <div class="container text-center">
+            <h2 class="mb-md">Ready to Start Planning?</h2>
+            <p class="mb-lg">Contact us today and let's discuss how we can make your event unforgettable.</p>
+            <a href="#contactForm" class="btn btn-primary">Send Us a Message</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Ruby Events</h4>
+                    <p>Premium catering and event hire services for luxury weddings, corporate functions, and private events.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul style="list-style: none;">
+                        <li>Chair & Furniture Hire</li>
+                        <li>Cutlery & Tableware</li>
+                        <li>Catering Equipment</li>
+                        <li>Bar Services</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: ruby@downlikeaclown.com<br>
+                    Phone: +27 69 420 6769<br>
+                    227 Bundus</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ruby Events. All rights reserved. | Designed for luxury hospitality experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Here you would typically send the data to your server
+            console.log('Form submitted:', data);
+            
+            // Show success message
+            alert('Thank you for your message! We will get back to you within 24 hours.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
